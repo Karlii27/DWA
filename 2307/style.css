@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
+:root{
+   --color-primario: hsl(180, 7%, 92%);
+   --color-primario-claro: hsl(0, 82%, 73%);
+   --color-acento: hsl(0, 36%, 4%);
+   --color-texto: hsl(0, 0%, 15%);
+   --color-fondo: hsl(40, 30%, 97%)
+}
+
+body{
+    margin: 0;
+    background-color: var(--color-primario);
+    font-family: Arial, sans-serif;
+}
+
+.hero{
+    background-image:
+     linear-gradient(to bottom, rgba(0,0,0,0.10), rgba(0,0,0,0.72)),
+     url(assets/rosa.jpg);
+     background-size: cover;
+     background-position: center;
+     min-height: 480px;
+     color:white;
+     padding: 48px;
+
+     /*Flexbox*/
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 10%;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    color: white;
+    margin: 0 0 16px 0;
+}
+
+.hero-content p {
+    color: white;
+    margin: 0 0 20px 0;
+    line-height: 1.5;
+}
+
+.btn-comprar{
+    border: none;
+    border-radius: 15px;
+    background-image: radial-gradient(circle at 30% 30%, var(--color-primario-claro), var(--color-acento));
+    color: var(--color-fondo);
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.cards-container{
+    display: grid;
+    padding: 16px;
+    gap: 8px;
+    grid-template-columns: repeat(12, 1fr);
+}
+
+.product-card{
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+     background-color: var(--color-primario-claro);
+     display: grid;
+     padding: 16px;
+     gap: 6px;
+     grid-column: span 4;
+     border-radius: 10px;
+     margin: 8px;
+}
+
+.site-footer {
+    background-image: linear-gradient(
+        to right,
+        var(--color-acento),
+        var(--color-primario-claro),
+        var(--color-fondo)
+    );
+    background-size: 200% 100%;
+    color: white;
+    text-align: center;
+    padding: 24px;
+    margin-top: 24px;
+}

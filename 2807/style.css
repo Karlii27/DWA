@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.hero{
+    background-image:
+     linear-gradient(to bottom, rgba(0,0,0,0.10), rgba(0,0,0,0.72)),
+     url("./assets/foto.jpg");
+     background-size: cover;
+     background-position: center;
+     min-height: 480px;
+     width:100%;
+     color:white;
+     padding: 48px;
+
+     /*Flexbox*/
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 10%;
+}
+
+.btn-reservar{
+    display: inline-block;
+    background: radial-gradient(circle, #ED7A26, #6C3FC9);
+    color: white;
+    padding: 12px 28px;
+}
+
